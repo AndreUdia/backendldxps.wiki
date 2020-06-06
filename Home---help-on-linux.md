@@ -15,7 +15,7 @@ Na nuvem
 
 postgres://arivaqxt:5D_VaKVptmJwojKem6Slo96BILm3jBKl@ruby.db.elephantsql.com:5432/arivaqxt
 
-Testes usando o Insominia – similar ao postman da google
+Testes usando o Insomnia – similar ao postman da google
 rodar o servidor de backend com nodemon server ou start
 
 Até aqui ok – sucesso
